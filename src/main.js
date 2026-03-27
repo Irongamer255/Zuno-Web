@@ -2,8 +2,12 @@ import './style.css'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import Lenis from 'lenis'
+import { injectSpeedInsights } from '@vercel/speed-insights'
 
 gsap.registerPlugin(ScrollTrigger)
+
+// Initialize Vercel Speed Insights
+injectSpeedInsights()
 
 // Performance optimization - Check for reduced motion preference
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
